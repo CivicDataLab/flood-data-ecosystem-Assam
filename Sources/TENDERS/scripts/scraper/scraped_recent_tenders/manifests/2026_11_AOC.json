@@ -1,0 +1,2130 @@
+{
+ "status": "AOC",
+ "from_date": "2026-11-01",
+ "to_date": "2026-11-30",
+ "portal_count": 352,
+ "listed": 352,
+ "max_tenders": null,
+ "selected": 352,
+ "already_on_disk": 0,
+ "fetched_this_run": 352,
+ "failed_this_run": 0,
+ "on_disk_total": 352,
+ "complete": true,
+ "failures": [],
+ "scraped_on": "16-Dec-2026 05:04 PM",
+ "tenders": [
+  {
+   "tenderId": "2026_WPTBC_54575_1",
+   "workItemId": "FgEs4SNyoG2_I4l-J2cTVw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_WPTBC_54339_1",
+   "workItemId": "fkSc72SX2kL0Prue8nz9bw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_WPTBC_54323_1",
+   "workItemId": "RIC55oOHHu8m_mD67Cn4Lw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_WPTBC_54274_1",
+   "workItemId": "qeuK36PNQejkJuw1MBAN9Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_WPTBC_54258_1",
+   "workItemId": "WFjz0odQO7p0rFPKJk43hw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_WPTBC_54227_1",
+   "workItemId": "OcBQDbDUPldGKcTW_CUDyQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_WPTBC_54123_1",
+   "workItemId": "EVNx6NAXndVzM5RqU-Cd2Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_WPTBC_54108_1",
+   "workItemId": "WYVZrs13Xxh37Ha53-Y1Ng",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_WPTBC_54035_1",
+   "workItemId": "swVqE_UbAsNYJkj1QdlqKg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_WPTBC_53971_1",
+   "workItemId": "FUIahorRFaODNM39ahwxKg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_WPTBC_53946_1",
+   "workItemId": "g5JEh0ABice5plzEcdF1Zw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_WPTBC_53852_1",
+   "workItemId": "slaXp7Imhjq-7oUrEdtfwg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_WPTBC_53821_1",
+   "workItemId": "-EGwIpQEdCkaB3jO-v06Xg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_WPTBC_53819_1",
+   "workItemId": "M6slpZVost0X2kxEhZLf4g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_WPTBC_53813_1",
+   "workItemId": "YWVAn7NmTRCqHI1kqKXdhg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_54479_1",
+   "workItemId": "DITuMP6kZ2X5p2rD0kNIXA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_54350_1",
+   "workItemId": "fiiS8u4oz2dOGnEDrG24xg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_54315_1",
+   "workItemId": "v_bcMGunyAhvXLd_7Bxytg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53942_1",
+   "workItemId": "6C6mXhJYQzSIvq94NctR-g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53941_1",
+   "workItemId": "pkSptTBnltsYh7YqB1atSA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53937_1",
+   "workItemId": "XimHEQOWj-WSsPQdHdvWVw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53936_1",
+   "workItemId": "w2KV6RhJNX2mqWLaN_J4iQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53898_1",
+   "workItemId": "SKl50HViXrFQuCdr9Hue1w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53756_1",
+   "workItemId": "n37gdsQcZlTrYiwBaUgL8g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53681_1",
+   "workItemId": "-nDftk-AgPDIMldpFkqK-A",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53680_1",
+   "workItemId": "j11CS4Y9RPH33q-omdf0xg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53678_1",
+   "workItemId": "cVmj7RuXW-kVaKlktjGzoQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53676_1",
+   "workItemId": "HUYAfvhM2L4bKvlFFbscZQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53605_1",
+   "workItemId": "9EXStbonwXtYkepWYR_z0w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53603_1",
+   "workItemId": "TKKBEyl0kpPEjJFXdLDPOQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53534_1",
+   "workItemId": "PRukRKV7hAqrnGJb5_5VqQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53514_1",
+   "workItemId": "bN5GxmRz7QUiKCfktTyuaQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53470_2",
+   "workItemId": "XNqOJnAWblDZeTjaN2tDVg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53453_1",
+   "workItemId": "oOknLwuNrGqRgwD5qjazJg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_53352_1",
+   "workItemId": "pXgLrhzaUcXGIuHUIjObVQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_52881_1",
+   "workItemId": "_IiScC5qizlokK64GmHp6g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_52823_1",
+   "workItemId": "-nuOzhpg_Sm91wfbLTKCkw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_52413_3",
+   "workItemId": "5PXoYEfiD1w6EMeFSMxzuQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_52413_1",
+   "workItemId": "R_BNr7ITgd8TPQESS_5UUQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_51709_1",
+   "workItemId": "wSkSgdE5yc8rOJ9pAjIa5w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_49815_1",
+   "workItemId": "vcTMYEuAxrM3tCbn9b7blA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_UDD_49812_1",
+   "workItemId": "Edz17St5ef6Ogda7tBKMsA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_SEEDE_51929_1",
+   "workItemId": "s3WzgYvVM0yaqKGe3EEntQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_SEED_53966_1",
+   "workItemId": "xmN95U_MUgq9zWiSdZ8DfQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_SE_54159_1",
+   "workItemId": "hlMvEI9Klf1fTQpgNxkAgQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWRDW_53104_2",
+   "workItemId": "Sivz1muQzk7MMKTgepRlEg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_53795_5",
+   "workItemId": "rNPRfeTta79P46f1xJf5Tg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_53795_4",
+   "workItemId": "FgViaa-TzXQJRJW69ppjlw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_53795_3",
+   "workItemId": "_rJiy0dAqfEhENYAYYHYVA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_53795_2",
+   "workItemId": "vVoUMFyZWVhDPSjgEM8Cgg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_53795_1",
+   "workItemId": "T0jUqSZ69urHpxw6lYsLtA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_53567_2",
+   "workItemId": "NDqcWsFvrbcfzwjW-8KLRA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_53406_1",
+   "workItemId": "gjnKUM07l8NejOK7SRkEbA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_53179_1",
+   "workItemId": "Ex3wsz0YrEGYv8uvB_KE0A",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_53138_1",
+   "workItemId": "QCouGRIxJiQqt9FnEMBwLw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_53094_1",
+   "workItemId": "-Mu0SDQ0OiVtvawMw-7BkQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_53091_1",
+   "workItemId": "umtlk3NftC5ibHg6gzFyog",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_52799_1",
+   "workItemId": "41wNb_VdFguYFkWbE3NQ5A",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_52189_1",
+   "workItemId": "6Zcc0IHBVna9DyS0vkEyBQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_52188_1",
+   "workItemId": "J7Wo4HTcBe45kZWCOBeOMA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_52176_1",
+   "workItemId": "tjeNrFJI5yGfnIE7y04Xdg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_52175_1",
+   "workItemId": "crmD4PilULwh-kBwmC3_AA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_52170_1",
+   "workItemId": "MyfKVR6WaKQtHCDj4zMUuw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_51720_1",
+   "workItemId": "9J7JTd7HCJUidQ_Gmy-D7Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_51719_1",
+   "workItemId": "R6zWE7923IKmqx3yEMI9Tg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_50575_1",
+   "workItemId": "_wW7KUxruMhbE9x9rjm3Cg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_50403_1",
+   "workItemId": "8R5dgXNYbvUaG9lPCF7RPw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_50370_1",
+   "workItemId": "POvX0B48SrJwiaBiEcITuw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWD_50058_22",
+   "workItemId": "fsFgPBdocHBoNjKbTTMphA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_54657_1",
+   "workItemId": "s1i6uZ1hb1gniwUTOF1rMg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_54040_1",
+   "workItemId": "QMtH3wFzkhD4-ooNGmOO-g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_53738_1",
+   "workItemId": "UA7WRNjEOctwZPnL4qGyqQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_53569_1",
+   "workItemId": "2chsfCVp2qNevEKYM09i1w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_53538_1",
+   "workItemId": "2dtUPLtiXlAGiS7hGxq0Ow",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_53288_1",
+   "workItemId": "0hTqcAA35J-1IigszEWUpw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_53021_1",
+   "workItemId": "WFJxV53OfoyU2Om8AJO7rw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_52964_1",
+   "workItemId": "7Bkwav37sjiNIeRviJc5Jg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_52953_1",
+   "workItemId": "5pgHSq30SzfbFGjcxdnjvg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_52636_1",
+   "workItemId": "qnGD3N-d1HKF-73cnZrdEQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_51980_1",
+   "workItemId": "4X84n_0Rm9GNw0XktgM7Rg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_51870_1",
+   "workItemId": "C0h8goGO6w4nbOeSRUCaxA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_51754_1",
+   "workItemId": "K52M_ZJGzbZ5daCGSKyRPA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_51576_4",
+   "workItemId": "uCtkB3x-N0wsj8OifKElLg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_51037_1",
+   "workItemId": "nNAjI4oSGpK0dSse1tBZBA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PWBNH_50297_1",
+   "workItemId": "xxZVvXZCpvW5ywry9vS_zw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PHED_52623_1",
+   "workItemId": "WMWJjK1S1WS31j8s9YjKzQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PCCF_54585_1",
+   "workItemId": "PipyfNh2NQDyIyCkqtAN2A",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PCCF_54286_1",
+   "workItemId": "-guoPXB9Yeh_q7D4Z0SZoQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_PCCF_53935_1",
+   "workItemId": "StHymInXpgPR1OOtqj4ohg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_NHM_53306_2",
+   "workItemId": "aLhBcAlzyUKj4dQaG7VwQA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_NHM_53306_1",
+   "workItemId": "SoLm7nPF4lcfa2FyS_ZCVA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_NHM_52977_1",
+   "workItemId": "WcxSWVmwEtJqj4SZ6ggmyA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_NHM_51577_1",
+   "workItemId": "pbFnCXs9Q-tFpEEwuGuAZQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_NDDB_51596_1",
+   "workItemId": "1jA5a7j-XfWSvNEDta0j9w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_MDRDE_52005_1",
+   "workItemId": "uYaf5ZFGzhK4xxMNcZk5nQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_MAU_54001_1",
+   "workItemId": "rSdXDbDhkzSqxvj-tQAWgQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_ICD_54043_1",
+   "workItemId": "uTWaPNuOWCLj-PHRTLlwcg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_ICD_52774_1",
+   "workItemId": "sdckKt46BxRViodyrd4ejg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_HFWD_54635_1",
+   "workItemId": "n3GyAm1rhm4FI57uLyCv8Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_HFWD_53008_1",
+   "workItemId": "ojcWkiYIQUbL_L3Kgr1IAg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_HE_54226_1",
+   "workItemId": "olkwzRqONuedldAaenjExg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_GUR_53724_1",
+   "workItemId": "MWMu1Sp83waLn0vvmj4g4g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_GUR_53722_1",
+   "workItemId": "kysjxAt8wSBUOzX0hFiDBA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_GU_52317_1",
+   "workItemId": "kPWL6ruLM9hPzIghDG_Viw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_GMDA_53963_1",
+   "workItemId": "2lZigmVZo7SY9dewCvwT1Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_GMDA_53962_1",
+   "workItemId": "VEcOYo-STc-WBJCdot4c6A",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_GMC_52547_1",
+   "workItemId": "FkysqUUPnvfYp4afIMBxcw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_GAD_52903_1",
+   "workItemId": "tyiHy2KcI0B6W5k6ECigjA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_FD_52828_1",
+   "workItemId": "iqIj2-_NerOjCKjo9KZlkw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_FD_52775_1",
+   "workItemId": "Huz_fN93yZN2pDOb0cG82Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_ED_53793_1",
+   "workItemId": "yRVa-0zxHhwOXuH3R8c5kw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_ED_53762_1",
+   "workItemId": "0EPUxVijg0D1A_XrZVqjxQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DoWR_52297_1",
+   "workItemId": "eT1Cfr5cSAcBQOK8rT-BEg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DoWR_52295_1",
+   "workItemId": "Uk473fgwD1mVfbLDK49UYg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DoWR_52046_1",
+   "workItemId": "larXe7sNIms0QRh7U3q_PA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DoWR_49888_1",
+   "workItemId": "2fnc3F93BVd_KSvyoY6CRg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DoWR_49887_1",
+   "workItemId": "YNMd2j16wmpahn0GlpfdmA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DHTS_53635_1",
+   "workItemId": "S8CsdnXYd_z3TWtUegCdEA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DHTS_53634_1",
+   "workItemId": "qV_PwRKlM_qi7iMWkwoI1w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DHTS_53631_1",
+   "workItemId": "OCHAkwjce80bxzeEhTIyiQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DHTS_53629_1",
+   "workItemId": "R3-2vWyeOpqJBX8BmeEWAA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DHTS_53627_1",
+   "workItemId": "LzcHRgwsUhHnG_LF-11dVg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_9",
+   "workItemId": "K7QwRJsWhUjlukb5mP7s7Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_8",
+   "workItemId": "gFBLu80g7ZPb12eS5Sl5dg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_7",
+   "workItemId": "hndOLN-h3gKRIbXCZydIuw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_6",
+   "workItemId": "BHOGhKDEGuac4FQ3ftnFBg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_5",
+   "workItemId": "RvQRQMO2dLl9H315dHi78g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_4",
+   "workItemId": "z64uGgRbZ4A_zvMvr1BHnQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_3",
+   "workItemId": "MAti6Pc1pPG0kLmLhAOkwA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_2",
+   "workItemId": "FU8N8E8slW4hAMxJDE_zmA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_19",
+   "workItemId": "lEOdRz1nFy5kq5xCt82J-A",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_17",
+   "workItemId": "ltxsqW9_SeNbqysN-1ZJ5A",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_16",
+   "workItemId": "UTgMUcxXlBQYDION3mRtug",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_15",
+   "workItemId": "2AIeC3dM1mIusWbMezdYwQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_14",
+   "workItemId": "L4k92r1Pmmx_C3WO-Mtxig",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_11",
+   "workItemId": "oLeIp8IVLiFZ6v5utYBVzA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_53012_1",
+   "workItemId": "CuRi8FmVjhWJHlTVpk_ehw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_52985_2",
+   "workItemId": "NK7U2CthgpsmklEkW-e5Qw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_52985_1",
+   "workItemId": "QP6aFhEyi9Qav4bu3XN4Sg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_52984_1",
+   "workItemId": "AbL1x3-iFvVQD-fuNY931A",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_DAASC_52873_1",
+   "workItemId": "aYUnwMEn-CLq8W6j-kzlqw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_54348_4",
+   "workItemId": "WK5iwS_rqf3O-689GmCTxg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_54337_4",
+   "workItemId": "-L7YUBLCJ_duqoXlzaZYwA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_54303_6",
+   "workItemId": "6JT5R0n-AGp7U2W4kJk8Rw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_54303_5",
+   "workItemId": "mXn8fASgJKTsbPmPm9kdrQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_54182_4",
+   "workItemId": "rny46qMUh_zZJdUFI7BDBw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_54182_3",
+   "workItemId": "OVaIa0GvwhD1c42iIC8T1w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_54182_18",
+   "workItemId": "9Ou6JgXxvnr0WQflHK5-Rw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_54182_17",
+   "workItemId": "l2pzgMJg-8E5FTealk8MoQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_54182_13",
+   "workItemId": "J-4R_qt1VxPlWdlsBbhdgw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_54182_11",
+   "workItemId": "_HtnDxBc-T4HjjjWv1lQYA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_54182_10",
+   "workItemId": "HnYumagvsB9r2hsiIaOZQQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_54182_1",
+   "workItemId": "jCOkv-xS4S0Ln6Ja8XqK-w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53949_3",
+   "workItemId": "Tx1zFGfgJWOZ121LvaJW9Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53949_21",
+   "workItemId": "aU5IQfqyHTVgFuCeZ9hjKA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53949_20",
+   "workItemId": "5ya69SDxMzLKMgsC2aHwOQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53949_18",
+   "workItemId": "fBFQYtaGInAavvy_N4v-LQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53949_16",
+   "workItemId": "y_mvwQPiLT3apreAjV75tQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53949_14",
+   "workItemId": "bTbHXUlEOTwDmUM5TS178w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53949_13",
+   "workItemId": "JQMAioBPK9Aku-Ses01l_A",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53949_12",
+   "workItemId": "Kj9VazELpA3s6qS5U7WX_A",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53949_10",
+   "workItemId": "qaPY4UvhoenPY885FASsKw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53938_4",
+   "workItemId": "Aqe8Ag7SV1VFkWpExeY8rQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53938_3",
+   "workItemId": "7QJS1UsORi7RagWIh7ufRA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53938_2",
+   "workItemId": "cF4M-HuQl1K0nOWlT4CSLA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53938_1",
+   "workItemId": "bPWQvGCofxkrHrjvCKn3gg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53932_6",
+   "workItemId": "CIDz-O9AmchAzARAqDDbiw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53932_5",
+   "workItemId": "dXbSslkyeo9gqADw6EWypA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53932_4",
+   "workItemId": "uvLFlMPiApFZBnQP1O-OMg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53932_3",
+   "workItemId": "vvvEa13JmabhCZTi7zm1_g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53932_2",
+   "workItemId": "5rbT5RuYUvJSo7RUzd4Rgg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53932_1",
+   "workItemId": "srzhZsmJfkYze-WmZS30SQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53785_2",
+   "workItemId": "IGiaCsmgZlzW62lHHBCZ4g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53785_1",
+   "workItemId": "xSYQU7BBJGf3mSWH62bJVA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53454_1",
+   "workItemId": "s5TaUpkHbpj9K0SoO85GKw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53451_1",
+   "workItemId": "5qf-ZTRLlJRmRjGN4afBgA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53314_1",
+   "workItemId": "7GhSERHt6u3VlplOAXiT9g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53243_1",
+   "workItemId": "WiUuJSiUSUeToU3VIdiUhA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_53011_1",
+   "workItemId": "_bh34PihKF_yGvONa0BrFg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_50877_1",
+   "workItemId": "5bmD39zb3N6V0JHwg9w9gQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_50778_1",
+   "workItemId": "vikvyjOX9ir0BBsxjorSuA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_50775_1",
+   "workItemId": "m-kfRijrR-o1Q1BrdfDAUw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_50690_1",
+   "workItemId": "qZbFASo53VEAAFsGbRaPYQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_50688_1",
+   "workItemId": "oQr0diMNXR09pX9af_CH0w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_50687_1",
+   "workItemId": "bNv4nzmA5-elStbuETpwMw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_50686_1",
+   "workItemId": "azQegKy9SXKDy9GBebR5pw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_50400_5",
+   "workItemId": "rCje4PWQ5oWfERuy83kAjg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_50278_1",
+   "workItemId": "X_AsmD4uCoR_i6KEF8lYwA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_50274_1",
+   "workItemId": "0ep0mNg3kl79VM7apUoP0w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_50270_1",
+   "workItemId": "D9SsL81O4dly9E3SUiZThA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BTC_50269_1",
+   "workItemId": "5bBETEqAYkyiR5M5JAhL2g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54548_1",
+   "workItemId": "-k7IX5SFrg7a4GFuozKInw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54402_1",
+   "workItemId": "hLATl4KV0Ag6W5bbOCKJuA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54389_1",
+   "workItemId": "2wFtwqGQsWsxPM5LqJHEMA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54367_2",
+   "workItemId": "MBeTjtlmd-rR4MtvmTS4tg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54367_1",
+   "workItemId": "80pRJ5kwUoUC39PkgNsXYA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54324_1",
+   "workItemId": "vzE0wlTMLmciccsCIkUVCw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54243_1",
+   "workItemId": "CDrv-PploF9If3Qt4uoBqA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54215_1",
+   "workItemId": "oPeKhsVNTJZLatw7IV32hw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54213_1",
+   "workItemId": "wIG0xKFMcBapeiL19Uri5g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54212_1",
+   "workItemId": "SiyyhZHEZ8qfTvpSvDcNHg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54211_1",
+   "workItemId": "pqoK2cmXRfzMV9-mmv3VRQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54203_3",
+   "workItemId": "Ts1lpuFIyFOnfKcBlB0Mgw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54203_2",
+   "workItemId": "cJeC3gMfNDYjBgq3ssPNag",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54203_1",
+   "workItemId": "mBqotjywgtw9naqKJNo3vA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54202_1",
+   "workItemId": "jPETx3i98Ugn4m9F831zXQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54181_1",
+   "workItemId": "zQGQXbgXgrmX0hVR8GYEgQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54180_1",
+   "workItemId": "uarejm_P1kzre0FThX_96Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54179_1",
+   "workItemId": "sQfy2VJgkm4iCps2F1JBKw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54176_1",
+   "workItemId": "H0N7ZICkDwXZO14ZgSMsew",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54172_1",
+   "workItemId": "Q4ZnxupMbJNT44jLGYzMIA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54170_1",
+   "workItemId": "kf_uh1j2yxOYA7dyO0uyQw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54030_1",
+   "workItemId": "rvQct1NpLzrIR8EZ1H3fRA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_54028_1",
+   "workItemId": "2XLfLwZcKTroxWVFDIYFqg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53905_1",
+   "workItemId": "FggjiFrlCjlSmGnms4ehQw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53904_1",
+   "workItemId": "1UibBebBaKknLfHcC-JdmQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53903_1",
+   "workItemId": "5M8oLCIyNH4Zx8rO1lWfCQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53902_1",
+   "workItemId": "k2k8snk5m0IVhMYtkl61hw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53901_1",
+   "workItemId": "HqOPwnmx6GBrbnJmP7iOeA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53900_1",
+   "workItemId": "J8lqt-DSvAq-AkSNIVH-FA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53864_1",
+   "workItemId": "3YG4vige_fPMXBitXfJ4OQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53771_1",
+   "workItemId": "CmpgmF8nFM3Dere1vYTIug",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53699_1",
+   "workItemId": "Kjap1cQBPIhEVT2Df5xj1w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53696_1",
+   "workItemId": "mOLzURhAlE5RcarJ-8qrag",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53669_1",
+   "workItemId": "H78V_QDi3bwIhjBmOrlBnQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53668_1",
+   "workItemId": "xeeC70FE2PzovK9FzSLbOg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53663_1",
+   "workItemId": "iM_uh9mq1WSYYP7Bk10a9w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53622_6",
+   "workItemId": "Wk1TTWqkWRDHh8EJqQW5UA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53622_3",
+   "workItemId": "UAnfBAJK_1QvY6wpwD9btQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53622_2",
+   "workItemId": "Mx3WEx7p-Plq30Q0g6OBZQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53622_1",
+   "workItemId": "WaewoAMFtbTIJPkrCDKC8w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53609_1",
+   "workItemId": "MlzzL49C0nlfuCtfpOQOIA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53608_1",
+   "workItemId": "vnBKdRrdZTIt4RpObdUvxg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53595_3",
+   "workItemId": "S4BJRVZLiwtwjo4ZvEaxPA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53595_2",
+   "workItemId": "G1dQhp1uc59w4ODq3zShOQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53595_1",
+   "workItemId": "vk4uaWo4podvT9CkiMYdZA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53588_6",
+   "workItemId": "Ye7vqiKIbKAc-YB_jN4i1Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53588_5",
+   "workItemId": "w10oTvTxSqf4G9JfNgCkJg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53588_2",
+   "workItemId": "5-sX29zYnlSDpsjbPLtWkw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53588_17",
+   "workItemId": "bnib_9kmb3DwIj5axxbOUw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53588_16",
+   "workItemId": "Kz9JDDIQLdNhzISF6bobkA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53588_14",
+   "workItemId": "oV4ezFVGWbT6ESsc8g1GzA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53588_13",
+   "workItemId": "llNAUNcTCBcwFjNfrZIqdw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53588_1",
+   "workItemId": "n6_ZnqaNH0XC6JXjC_xl8g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53565_6",
+   "workItemId": "aqr7d2HHK9piuX6RqzIXcw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53565_5",
+   "workItemId": "JuETl1P0_a5wrtdwEoqRXg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53565_4",
+   "workItemId": "rWhTNEHZgJAlWtDEN0hgMw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53505_1",
+   "workItemId": "PlWt-IneKjvS3xwaSyMqpQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53480_1",
+   "workItemId": "mHwI7LtM6hvPCCQn3S4Clg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53479_1",
+   "workItemId": "sFg-ZpLUSf1jRy5I1L_TdA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53408_1",
+   "workItemId": "NUVTyj7WpL5Q09c_g5a_Mg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53378_1",
+   "workItemId": "MTeZx6A9qKbgrsPYLKUUyw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53353_1",
+   "workItemId": "lh0eRk5paYnv0QBKjazmTg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53112_1",
+   "workItemId": "bzfnnyLpmHW3PriD9IAPYA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53111_1",
+   "workItemId": "VecGc9ffakUaXmRF-mvygA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_53109_1",
+   "workItemId": "b9fE1Cax_Mo5IhI8lfRVHA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_52715_1",
+   "workItemId": "N7XbXyRMEEJbwzmNWeBmZA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_52292_1",
+   "workItemId": "LzSNdbOBDl5Spq9ZXcOPpQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_52287_1",
+   "workItemId": "HjaPcNPqPYPf3EIECsDO2w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_52285_1",
+   "workItemId": "f0E5d-V9hpSRCAvrALhVXw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_52283_1",
+   "workItemId": "ONq2jdqA-G1Nn1Okj-wwgg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_52282_1",
+   "workItemId": "5K-qRXGxTrnEaQtA4CIuVg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_52281_1",
+   "workItemId": "-rT3F1Vyf0wC_UVPH2uMAw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_52280_1",
+   "workItemId": "hihR6a9LH9efCJhNBZWkxQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_52278_1",
+   "workItemId": "oVgWa3Mx14i5VwPelHz_KQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_52277_1",
+   "workItemId": "XYJnRfAcaNGc2FDwzhQuNg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_52275_1",
+   "workItemId": "8qXejXhIs5fconMBojlzrg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_52273_1",
+   "workItemId": "vrdyHGXjIckU2xd9txoK4g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_52272_1",
+   "workItemId": "wwfSNsCHuX6GxvhmG8Duwg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_52270_1",
+   "workItemId": "PiXZCAa8hiKqWiZVoYXCBw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_51686_3",
+   "workItemId": "2yGUcLeo0JxJY7ti1rCgvg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_51141_1",
+   "workItemId": "IgYY8W4gMbjQeOjkYngxwg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_50865_1",
+   "workItemId": "5Osfr5E78FekgAol-9Ho6A",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_50812_1",
+   "workItemId": "y3kdd2CE62-RNs33uMqqIA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_50771_1",
+   "workItemId": "m8GQG7osKbQlXrGR0-mhSQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_50768_1",
+   "workItemId": "b2zUBPhCuoc-zkbLaudsHg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_50736_1",
+   "workItemId": "bmhXe2K5a6FHDe4waDYZgA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_50735_1",
+   "workItemId": "yXJsGwCuGnc5FN9ubqPU4w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_50376_1",
+   "workItemId": "ZymIZIVmK-LjPtY_udJS7Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_50241_5",
+   "workItemId": "EHC-0tow4ejb6E5N0QgdXA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_50241_4",
+   "workItemId": "MDLvRIbe8Lo1cJcbLZDKMA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_50241_3",
+   "workItemId": "Re1AM4a3nbjC0DE8XhLpew",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_50241_2",
+   "workItemId": "c4tkgtidcFw15WqSTibapA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_BoTC_50241_1",
+   "workItemId": "ZydvcNDh_PGc5qmC331dVA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_APHC_51357_1",
+   "workItemId": "zDa3Txutd-i0z382zb5mWw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_APHC_51354_1",
+   "workItemId": "MOIF0VT5phJgeomdm0a8RA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_APHC_51339_1",
+   "workItemId": "jz2FmmoIJ9rt6tW1UktgHQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_APHC_51322_1",
+   "workItemId": "iB5B65N-JW3qeHjDSrcXEQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_APHC_51273_1",
+   "workItemId": "O59YYzDTfZaVijcPht_l0w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_APHC_51234_1",
+   "workItemId": "S4Wn3cgKQNNWZo8GwC33DA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_APHC_51221_1",
+   "workItemId": "N5PI6qW27eDMy5WfPKFaCA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_APGCL_52346_1",
+   "workItemId": "qVxLxr9hL9VVjxbc_2QR7A",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_APDCL_53581_1",
+   "workItemId": "16JFLYIsIzxmOyyoioN4Cw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_APDCL_53465_1",
+   "workItemId": "LVnetSvLBFFahje-DUtd9w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_APDCL_53442_1",
+   "workItemId": "DAMQvGcCiNX3MXNqgb0M2g",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_APDCL_52286_1",
+   "workItemId": "Qb-a2LZlB1NbqP91PvN36w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_APDCL_50191_1",
+   "workItemId": "WCIEhDicPdxgPHbfZwRnzg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_AEGCL_52872_1",
+   "workItemId": "a_KK37RbTAMz2lIcCKIFKQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_AEGCL_52362_1",
+   "workItemId": "JEXIL-fouRIUoTMkbOGJmQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_AEGCL_52299_1",
+   "workItemId": "2FaH_KFuTMVRxHl8TPeoUg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_AEGCL_51595_1",
+   "workItemId": "xLHeoI61469aaUGWzSjYkQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_AEGCL_51567_1",
+   "workItemId": "VDjuAb4V4iGdHwqzNncHdw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_AAU_53582_1",
+   "workItemId": "f1FM0GvPvEvbXty8Edkl9Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_AAU_52815_2",
+   "workItemId": "U-B3HylTClSyFBxyjY-XFg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_AAU_52743_2",
+   "workItemId": "lsgmV4shyteQtCozCGOMSw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2026_AAU_52742_2",
+   "workItemId": "yrOzPF0yXLOT19Brps09UA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_UDD_48877_1",
+   "workItemId": "-AlEpS8I6qKSHtqo_PxiIQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_UDD_48643_1",
+   "workItemId": "c8fV3srGbsX-c_0v-9jXKA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_UDD_44899_1",
+   "workItemId": "KG6PNRzeKbSiUH8yuKlRdg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_49573_65",
+   "workItemId": "IMEUiHkDq0gx2IdsNxAHlA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_49573_64",
+   "workItemId": "rU_NRC8CJeftSjY90nRA4Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_49573_63",
+   "workItemId": "aDYeuth6z8IZydl2wKABAA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_49573_61",
+   "workItemId": "BkySwUG2SBajOstzWEJpUA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_49414_1",
+   "workItemId": "L7awjXawF02O3NBlFTgnTg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_49023_3",
+   "workItemId": "O46Cw5W7EOhycPYzXb_F-w",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_48876_1",
+   "workItemId": "-j2_DhqGlOyxdVnBd1UKaw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_47085_71",
+   "workItemId": "k24tuYgd7WL0NJx6bizXdQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_47085_70",
+   "workItemId": "XEr2pORO_1QessbYXtbUpg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_46306_7",
+   "workItemId": "UvEHysO-ezziJa_1mxiWJg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_46304_4",
+   "workItemId": "sYT7zjmOhHom1QeYEISLMA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_46196_33",
+   "workItemId": "xYps7CRwg47fLMIRncpJug",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_46196_24",
+   "workItemId": "6wPLIjl1mk5YX44IS8vVuQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_46196_21",
+   "workItemId": "-5t__19JdyvBD1ZXRinMRg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_46191_54",
+   "workItemId": "PJstM5fnuu9vR73h8RNDDQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_46191_36",
+   "workItemId": "BCEXSnTIka1KepR_dIrLxA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_46191_13",
+   "workItemId": "gFIbibnIkgJpUcaA1cjSJw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_45926_162",
+   "workItemId": "1VeSib-Tb4eOKgwHq2Jl4Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_45926_127",
+   "workItemId": "-sFcyl64mA-zWMb3sB9ypA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_45875_1",
+   "workItemId": "Y6WLSWxtE6QUrpneyV-2lw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_PWD_45818_19",
+   "workItemId": "5c2IxpH4z4MclczfWBLlpQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_NHM_49795_3",
+   "workItemId": "AJS_GEr9MU725TE2bv7MoQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_MDRDE_49091_1",
+   "workItemId": "NHOtF6xyKV1erKfhifFp8A",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_HFWD_44714_1",
+   "workItemId": "K8LQVhu7ApV5TFDSBhUmBg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_DoWR_49403_2",
+   "workItemId": "4fzZ_wWhLyoaptTVYlyAvQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_DoWR_49108_1",
+   "workItemId": "4MGTcumIxOwh1jC5QDgRPw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_DoWR_49106_1",
+   "workItemId": "vAYdYfTD-FPMt1jwbSz2mw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_DoWR_48377_1",
+   "workItemId": "4fJ-vtpwL_CVqWEF1Xqhzw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_DAASC_45212_1",
+   "workItemId": "QSTulUpR138VLg2wxLHGqA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_BTC_49235_1",
+   "workItemId": "KL8Sxj4g5_j6vbRjTIZqkQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_BoTC_49727_1",
+   "workItemId": "wmKM3D2GgE4iAnTamczbMA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_BoTC_46129_1",
+   "workItemId": "tjv21Aeef5BX3V-NoIg0Xw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_BoTC_46128_1",
+   "workItemId": "BrRq25FabdQl0IRKoOt_XA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2025_APDCL_47973_1",
+   "workItemId": "1jUJJZipAWIiUrEBjKdEeg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2024_UDD_39050_2",
+   "workItemId": "hadF6IkcbJGb23j9aLVvZg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2024_PWRDW_37476_10",
+   "workItemId": "DLayzj7OfNKDsnuAe4U3lw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2024_NHM_41002_1",
+   "workItemId": "MfhLJbZFXSei8OSfE1G3Lg",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2024_HFWD_40607_1",
+   "workItemId": "adolNvF3nvk3rVWoiK4LjA",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2024_DIPR_38990_1",
+   "workItemId": "GyOZr5zD_-M1REg-FuHm3Q",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2024_BoTC_36945_1",
+   "workItemId": "_w4zKJvpFUeXDqYqn6YSuw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2023_PWD_32317_1",
+   "workItemId": "0mgIHjGsULD0Xi8aMb1Sww",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2023_DoWR_30120_4",
+   "workItemId": "tmpJ4rQA634T0U7AHHkwmw",
+   "tenderStage": "AOC",
+   "on_disk": true
+  },
+  {
+   "tenderId": "2023_DHTS_32395_1",
+   "workItemId": "5KMeAbZ4z_JLYIZt2o0uiQ",
+   "tenderStage": "AOC",
+   "on_disk": true
+  }
+ ]
+}
